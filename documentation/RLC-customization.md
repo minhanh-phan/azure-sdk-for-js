@@ -213,7 +213,7 @@ import { DefaultAzureCredential } from "@azure/identity";
 
 const client = MyServiceClient("https://<endpoint>", new DefaultAzureCredential());
 const listResponse = await client.listItems(<parameter>);
-if (listResponse.status != "201") {
+if (listResponse.status !== "200") {
   throw new Error("Error");
 }
 
