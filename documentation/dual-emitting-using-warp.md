@@ -22,6 +22,8 @@ const currentDir = dirname(fileURLToPath(import.meta.url));
 const currentDir = __dirname;
 ```
 
+Polyfill substitution is opt-in: set `polyfillSuffix: "-cjs"` on the `commonjs` target in your package's `warp.config.yml`.
+
 Note that the file naming convention is important! The CommonJS polyfill _must_:
 
 1. Begin with the same file name as the ESM flavor
